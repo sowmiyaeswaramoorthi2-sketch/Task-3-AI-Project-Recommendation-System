@@ -1,0 +1,61 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+    color: #2c3e50;
+}
+
+form{
+    text-align: center;
+    margin-bottom: 30px;
+}
+input{
+    width: 400px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+
+}
+button{
+    padding: 12px 25px;
+    border:none;
+    border-radius: 8px;
+    background-color: #3498db;
+    color:white;
+    cursor: pointer;
+}
+.result-card{
+    background-color: white;
+    padding: 15px;
+    margin: 15px auto;
+    width: 70%;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+
+}
+
+button:hover{
+    background-color: #3498db;
+    color: white;
+}
+.result-card:hover{
+    transform: scale(1.02);
+}
+.project-count{
+    text-align:center;
+    font-size: 18px;
+    font-weight: bold;
+    color:#555;
+}
+footer{
+    text-align:center;
+    margin-top: 40px;
+    padding:20px;
+    background-color: #2c3e50;
+    color:white;
+}

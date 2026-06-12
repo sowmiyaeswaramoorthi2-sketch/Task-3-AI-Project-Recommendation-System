@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Project Recommendation System</title>
+    <link
+        rel ="stylesheet"
+        href="{{url_for('static', filename='style.css')}}">
+</head>
+
+<body>
+
+<h1>AI Project Recommendation System</h1>
+<p class="project-count">
+    Total AI Projects Available: {{ total_projects }}
+</p>
+
+<form method="POST">
+
+    <input
+        type="text"
+        name="skills"
+        placeholder="python, ai, nlp"
+    >
+
+    <button type="submit">
+        Get Recommendations
+    </button>
+
+</form>
+
+<hr>
+
+
+
+    <h2>Top Recommended Projects</h2>
+    {% if recommendations %}
+    {% for project, score, percentage in recommendations %}
+    <div class="result-card">
+        <h2>{{project.name}}</h2>
+        <p><strong>Match percentage:</strong> {{ percentage }}%</p>
+
+        <p><strong>Category:</strong> {{ project.category }}</p>
+
+        <p><strong>Level:</strong> {{ project.level }}</p>
+
+        <p>{{ project.description }}</p>
+
+    </div>
+
+    {% endfor %}
+{% else %}
+    <p> No matching projects found.</p>
+{% endif %}
+
+<hr>
+<footer>
+    <p>
+        Developed by Sowmiya | AI Project Recommendation System
+    </p>
+</footer>
+
+
+</body>
+</html>
